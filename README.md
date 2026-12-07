@@ -4,7 +4,7 @@ A local-first AI workspace with your own models, private conversations, ordinary
 
 The runtime uses only Pi Agent Core + Pi AI npm packages—not a repository checkout or coding-agent CLI. Icons are from [Lucide](https://lucide.dev), served locally.
 
-Project home: [bascilly.netlify.app](https://bascilly.netlify.app/) · npm: [`@bascillyai/bos`](https://www.npmjs.com/package/@bascillyai/bos) · contact: [hello@bascilly.netlify.app](mailto:hello@bascilly.netlify.app).
+Project home: [bascilly.netlify.app](https://bascilly.netlify.app/) · npm: [`@bascillyai/bos`](https://www.npmjs.com/package/@bascillyai/bos).
 
 ## Run from source
 

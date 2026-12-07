@@ -87,7 +87,7 @@ try {
   assert.equal(metadata.name, '@bascillyai/bos'); assert.equal(metadata.license, 'Apache-2.0');
   assert.equal(metadata.repository.url, 'git+https://github.com/bascillyai/bascillyOS.git');
   assert.equal(metadata.homepage, 'https://bascilly.netlify.app/');
-  assert.equal(metadata.bugs.email, 'hello@bascilly.netlify.app');
+  assert.equal(metadata.bugs.url, 'https://github.com/bascillyai/bascillyOS/issues');
   assert.equal(metadata.bin['bascilly-os'], 'bin/bascilly-os.mjs'); assert.ok(!existsSync(join(installed, 'node_modules/playwright')));
   await access(process.platform === 'win32' ? join(prefix, 'bascilly-os.cmd') : join(prefix, 'bin/bascilly-os'));
   await smoke([join(installed, 'bin/bascilly-os.mjs')], 'npm global install');

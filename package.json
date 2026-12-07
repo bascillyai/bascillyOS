@@ -9,8 +9,7 @@
   },
   "homepage": "https://bascilly.netlify.app/",
   "bugs": {
-    "url": "https://github.com/bascillyai/bascillyOS/issues",
-    "email": "hello@bascilly.netlify.app"
+    "url": "https://github.com/bascillyai/bascillyOS/issues"
   },
   "publishConfig": {
     "access": "public"
